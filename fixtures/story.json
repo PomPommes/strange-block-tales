@@ -1,0 +1,599 @@
+{
+ "id": "2026-12-29-shadow-suitcase",
+ "title": "My Shadow Packed a Suitcase",
+ "description": "In this town, your shadow does what you're too scared to do.",
+ "tags": [
+  "story",
+  "animation",
+  "shorts"
+ ],
+ "variety": {
+  "rule_family": "shadows",
+  "main_setting": "forest",
+  "stake": "missing-parent",
+  "twist": "helpers-not-threat",
+  "ending": "reunion",
+  "narrator_role": "son",
+  "tone": "bittersweet",
+  "structure": "follow-the-mystery"
+ },
+ "music": "dreamy",
+ "cast": [
+  {
+   "id": "leo",
+   "role": "narrator",
+   "voice": "narrator",
+   "scale": 0.85,
+   "skin": "#ffd0a0",
+   "hair": "messy",
+   "hair_color": "#6b3f1d",
+   "top": "hoodie",
+   "top_color": "#9b4ddb",
+   "bottom_color": "#2b3350",
+   "accessory": "none"
+  },
+  {
+   "id": "ivy",
+   "role": "other",
+   "voice": "narrator",
+   "scale": 0.95,
+   "skin": "#ffd0a0",
+   "hair": "ponytail",
+   "hair_color": "#6b3f1d",
+   "top": "jacket",
+   "top_color": "#2fa38a",
+   "bottom_color": "#39405e",
+   "accessory": "scarf"
+  },
+  {
+   "id": "mom",
+   "role": "other",
+   "voice": "narrator",
+   "scale": 1.1,
+   "skin": "#f5c496",
+   "hair": "long",
+   "hair_color": "#54311a",
+   "top": "dress",
+   "top_color": "#d8606b",
+   "bottom_color": "#5a3b52",
+   "accessory": "none"
+  },
+  {
+   "id": "ms_oak",
+   "role": "other",
+   "voice": "narrator",
+   "scale": 1.1,
+   "skin": "#b9794f",
+   "hair": "bun",
+   "hair_color": "#2a1a12",
+   "top": "jacket",
+   "top_color": "#3f6fb5",
+   "bottom_color": "#333333",
+   "accessory": "glasses"
+  },
+  {
+   "id": "baker",
+   "role": "other",
+   "voice": "narrator",
+   "scale": 1.1,
+   "skin": "#e8b48a",
+   "hair": "cap",
+   "hair_color": "#ffffff",
+   "top": "apron",
+   "top_color": "#f0f0f0",
+   "bottom_color": "#6d4c41",
+   "accessory": "none"
+  },
+  {
+   "id": "mayor",
+   "role": "other",
+   "voice": "narrator",
+   "scale": 1.1,
+   "skin": "#f1c7a5",
+   "hair": "bald",
+   "hair_color": "#777777",
+   "top": "uniform",
+   "top_color": "#22304f",
+   "bottom_color": "#1a2238",
+   "accessory": "hat"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "narration": "In my town, your shadow does whatever you're too scared to do.",
+   "set": "street",
+   "time": "sunset",
+   "camera": {
+    "move": "push_in",
+    "framing": "wide",
+    "target": "leo"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "neutral",
+     "action": "shadow_act",
+     "tint": null
+    }
+   ],
+   "props": [],
+   "effect": "none",
+   "sfx": "riser"
+  },
+  {
+   "id": "s02",
+   "narration": "Last night, mine packed a suitcase.",
+   "set": "bedroom",
+   "time": "night",
+   "camera": {
+    "move": "push_in",
+    "framing": "medium",
+    "target": "case"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "shocked",
+     "action": "cower",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "case",
+     "type": "suitcase",
+     "spot": "right",
+     "color": "#b0413e",
+     "scale": 1.0
+    }
+   ],
+   "effect": "speed_lines",
+   "sfx": "sting"
+  },
+  {
+   "id": "s03",
+   "narration": "Most shadows do small things. My teacher's shadow dances during tests.",
+   "set": "classroom",
+   "time": "day",
+   "camera": {
+    "move": "static",
+    "framing": "wide",
+    "target": "set"
+   },
+   "actors": [
+    {
+     "id": "ms_oak",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "neutral",
+     "action": "shadow_act",
+     "tint": null
+    },
+    {
+     "id": "leo",
+     "spot": "front_left",
+     "facing": "away",
+     "emotion": "laughing",
+     "action": "sit",
+     "tint": null
+    }
+   ],
+   "props": [],
+   "effect": "none",
+   "sfx": "pop"
+  },
+  {
+   "id": "s04",
+   "narration": "The baker's shadow slaps the mayor every single morning.",
+   "set": "shop",
+   "time": "day",
+   "camera": {
+    "move": "pan_right",
+    "framing": "medium",
+    "target": "baker"
+   },
+   "actors": [
+    {
+     "id": "baker",
+     "spot": "left",
+     "facing": "camera",
+     "emotion": "smug",
+     "action": "shadow_act",
+     "tint": null
+    },
+    {
+     "id": "mayor",
+     "spot": "right",
+     "facing": "camera",
+     "emotion": "angry",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "cake",
+     "type": "cake",
+     "spot": "center",
+     "color": "#f4a6c0",
+     "scale": 1.0
+    }
+   ],
+   "effect": "none",
+   "sfx": "thud"
+  },
+  {
+   "id": "s05",
+   "narration": "But a suitcase means one thing. Some part of you wants to leave.",
+   "set": "bedroom",
+   "time": "night",
+   "camera": {
+    "move": "static",
+    "framing": "close",
+    "target": "leo"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "scared",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "case",
+     "type": "suitcase",
+     "spot": "right",
+     "color": "#b0413e",
+     "scale": 1.0
+    }
+   ],
+   "effect": "dark_vignette",
+   "sfx": "none"
+  },
+  {
+   "id": "s06",
+   "narration": "I told my sister Ivy. She went completely quiet.",
+   "set": "kitchen",
+   "time": "day",
+   "camera": {
+    "move": "static",
+    "framing": "medium",
+    "target": "ivy"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "spot": "left",
+     "facing": "ivy",
+     "emotion": "scared",
+     "action": "idle",
+     "tint": null
+    },
+    {
+     "id": "ivy",
+     "spot": "right",
+     "facing": "leo",
+     "emotion": "suspicious",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "t",
+     "type": "table",
+     "spot": "center",
+     "color": "#8b5a2b",
+     "scale": 1.0
+    }
+   ],
+   "effect": "none",
+   "sfx": "none"
+  },
+  {
+   "id": "s07",
+   "narration": "Then she showed me her shadow. It was holding a map.",
+   "set": "kitchen",
+   "time": "day",
+   "camera": {
+    "move": "push_in",
+    "framing": "close",
+    "target": "ivy"
+   },
+   "actors": [
+    {
+     "id": "ivy",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "sad",
+     "action": "shadow_act",
+     "tint": null
+    }
+   ],
+   "props": [],
+   "effect": "flash",
+   "sfx": "whoosh"
+  },
+  {
+   "id": "s08",
+   "narration": "So that night we followed them. Two shadows, walking without us.",
+   "set": "street",
+   "time": "night",
+   "camera": {
+    "move": "pan_left",
+    "framing": "wide",
+    "target": "set"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "scared",
+     "action": "walk",
+     "tint": null
+    },
+    {
+     "id": "ivy",
+     "spot": "right",
+     "facing": "right",
+     "emotion": "scared",
+     "action": "walk",
+     "tint": null
+    }
+   ],
+   "props": [],
+   "effect": "fog",
+   "sfx": "footsteps"
+  },
+  {
+   "id": "s09",
+   "narration": "They stopped at the old gate, where our mom left six years ago.",
+   "set": "forest",
+   "time": "night",
+   "camera": {
+    "move": "pull_out",
+    "framing": "wide",
+    "target": "g"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "spot": "front_left",
+     "facing": "away",
+     "emotion": "sad",
+     "action": "idle",
+     "tint": null
+    },
+    {
+     "id": "ivy",
+     "spot": "front_right",
+     "facing": "away",
+     "emotion": "sad",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "g",
+     "type": "gate",
+     "spot": "center",
+     "color": "#444a55",
+     "scale": 1.2
+    }
+   ],
+   "effect": "fog",
+   "sfx": "none"
+  },
+  {
+   "id": "s10",
+   "narration": "Dad always said she never looked back.",
+   "set": "forest",
+   "time": "night",
+   "camera": {
+    "move": "static",
+    "framing": "close",
+    "target": "leo"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "crying",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [],
+   "effect": "none",
+   "sfx": "none"
+  },
+  {
+   "id": "s11",
+   "narration": "Ivy grabbed my sleeve. Our shadows had put the suitcase down, and they were pointing.",
+   "set": "forest",
+   "time": "night",
+   "camera": {
+    "move": "pan_right",
+    "framing": "medium",
+    "target": "set"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "shocked",
+     "action": "shadow_act",
+     "tint": null
+    },
+    {
+     "id": "ivy",
+     "spot": "right",
+     "facing": "left",
+     "emotion": "scared",
+     "action": "point",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "case",
+     "type": "suitcase",
+     "spot": "center",
+     "color": "#b0413e",
+     "scale": 1.0
+    }
+   ],
+   "effect": "none",
+   "sfx": "riser"
+  },
+  {
+   "id": "s12",
+   "narration": "But there was already a shadow at the gate. A tall one.",
+   "set": "forest",
+   "time": "night",
+   "camera": {
+    "move": "push_in",
+    "framing": "medium",
+    "target": "g"
+   },
+   "actors": [
+    {
+     "id": "ivy",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "shocked",
+     "action": "point",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "g",
+     "type": "gate",
+     "spot": "center",
+     "color": "#444a55",
+     "scale": 1.2
+    }
+   ],
+   "effect": "dark_vignette",
+   "sfx": "knock"
+  },
+  {
+   "id": "s13",
+   "narration": "It had been standing there for six years. Waiting to come home.",
+   "set": "forest",
+   "time": "night",
+   "camera": {
+    "move": "orbit",
+    "framing": "wide",
+    "target": "g"
+   },
+   "actors": [
+    {
+     "id": "mom",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "sad",
+     "action": "shadow_act",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "g",
+     "type": "gate",
+     "spot": "back_left",
+     "color": "#444a55",
+     "scale": 1.2
+    }
+   ],
+   "effect": "fog",
+   "sfx": "bell"
+  },
+  {
+   "id": "s14",
+   "narration": "Our shadows weren't packing to leave.",
+   "set": "forest",
+   "time": "sunset",
+   "camera": {
+    "move": "static",
+    "framing": "close",
+    "target": "ivy"
+   },
+   "actors": [
+    {
+     "id": "ivy",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "happy",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [],
+   "effect": "sparkle",
+   "sfx": "sparkle"
+  },
+  {
+   "id": "s15",
+   "narration": "They were packing to bring her back.",
+   "set": "forest",
+   "time": "sunset",
+   "camera": {
+    "move": "pull_out",
+    "framing": "wide",
+    "target": "set"
+   },
+   "actors": [
+    {
+     "id": "leo",
+     "spot": "left",
+     "facing": "camera",
+     "emotion": "happy",
+     "action": "cheer",
+     "tint": null
+    },
+    {
+     "id": "mom",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "crying",
+     "action": "wave",
+     "tint": null
+    },
+    {
+     "id": "ivy",
+     "spot": "right",
+     "facing": "camera",
+     "emotion": "happy",
+     "action": "cheer",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "case",
+     "type": "suitcase",
+     "spot": "front_right",
+     "color": "#b0413e",
+     "scale": 1.0
+    }
+   ],
+   "effect": "sparkle",
+   "sfx": "none"
+  }
+ ]
+}
