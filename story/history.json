@@ -1,1 +1,57 @@
-[]
+[
+ {
+  "id": "2026-12-31-monster-pays-rent",
+  "date": "2026-12-31",
+  "title": "The Monster Under My Bed Pays Rent",
+  "description": "Nia's monster pays rent in buttons and keys, and now he says he needs a bigger room.",
+  "variety": {
+   "rule_family": "monster-tenant",
+   "main_setting": "bedroom",
+   "stake": "own-bedroom",
+   "twist": "second-tenant",
+   "ending": "new-duty",
+   "narrator_role": "landlord",
+   "tone": "playful",
+   "structure": "negotiation"
+  },
+  "cast": [
+   {
+    "id": "nia",
+    "role": "narrator",
+    "hair": "ponytail",
+    "hair_color": "#e8c35a",
+    "top": "tshirt",
+    "top_color": "#e5484d",
+    "accessory": "bow"
+   },
+   {
+    "id": "gran",
+    "role": "other",
+    "hair": "bun",
+    "hair_color": "#d8d8d8",
+    "top": "apron",
+    "top_color": "#5fa8d3",
+    "accessory": "glasses"
+   }
+  ],
+  "narration": [
+   "The monster under my bed pays rent, and yesterday he complained.",
+   "His name is Gus. Every Sunday he pays me three shiny buttons.",
+   "In return he gets all the dark, all the dust, and one warm sock a month.",
+   "Now he wants a bigger room. I crossed my arms and said, absolutely not.",
+   "Gus raised his offer. Six buttons, and a key to something.",
+   "Then weird things started happening. My night light marched itself under the bed.",
+   "My picture book vanished. So did half a birthday cake.",
+   "Gran just smiled into her tea. She said tenants only do that for one reason.",
+   "At midnight I grabbed a flashlight, held my breath, and crawled all the way under there.",
+   "Gus was reading my book, very softly, to something very small.",
+   "He didn't want a bigger room. He wanted a second bed.",
+   "His daughter is scared of the dark. Yes, a monster.",
+   "So we signed a new deal. I donated my old doll bed.",
+   "Gran helped me hang the lamp. The buttons stopped, because family stays free.",
+   "Now every night, somebody tiny asks me to check on top of the bed.",
+   "For monsters. I always look. That's my job now."
+  ],
+  "video_id": "avtmpTHD-7A"
+ }
+]
