@@ -1,0 +1,640 @@
+{
+ "id": "2026-12-29-early-lost-and-found",
+ "title": "The Lost and Found Gives Things Back Early",
+ "description": "At Priya's school, the lost and found returns things one day before you lose them.",
+ "tags": [
+  "story",
+  "animation",
+  "shorts"
+ ],
+ "variety": {
+  "rule_family": "early-returns",
+  "main_setting": "school-hall",
+  "stake": "best-friend",
+  "twist": "loss-is-a-person",
+  "ending": "kept-promise",
+  "narrator_role": "student",
+  "tone": "tense",
+  "structure": "day-by-day"
+ },
+ "music": "tense",
+ "narrator_voice": "female",
+ "cast": [
+  {
+   "id": "priya",
+   "role": "narrator",
+   "voice": "narrator",
+   "scale": 0.85,
+   "skin": "#c68a5e",
+   "hair": "bun",
+   "hair_color": "#1c130d",
+   "top": "tshirt",
+   "top_color": "#f2b134",
+   "bottom_color": "#34495e",
+   "accessory": "glasses"
+  },
+  {
+   "id": "theo",
+   "role": "other",
+   "voice": "narrator",
+   "scale": 0.9,
+   "skin": "#f6d2b0",
+   "hair": "curly",
+   "hair_color": "#c0531f",
+   "top": "jacket",
+   "top_color": "#2e8b57",
+   "bottom_color": "#3b3b4f",
+   "accessory": "backpack"
+  },
+  {
+   "id": "mr_vance",
+   "role": "other",
+   "voice": "narrator",
+   "scale": 1.1,
+   "skin": "#e3b08c",
+   "hair": "bald",
+   "hair_color": "#888888",
+   "top": "uniform",
+   "top_color": "#6e6e78",
+   "bottom_color": "#40404a",
+   "accessory": "glasses"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "narration": "The lost and found at my school gives things back one day early.",
+   "set": "school_hall",
+   "time": "day",
+   "camera": {
+    "move": "push_in",
+    "framing": "wide",
+    "target": "bin"
+   },
+   "actors": [
+    {
+     "id": "priya",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "neutral",
+     "action": "point",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "bin",
+     "type": "box",
+     "spot": "center",
+     "color": "#c98a3d",
+     "scale": 1.3
+    }
+   ],
+   "effect": "none",
+   "sfx": "riser"
+  },
+  {
+   "id": "s02",
+   "narration": "On Monday it handed me my house key. It was still in my pocket.",
+   "set": "school_hall",
+   "time": "day",
+   "camera": {
+    "move": "static",
+    "framing": "medium",
+    "target": "priya"
+   },
+   "actors": [
+    {
+     "id": "priya",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "shocked",
+     "action": "hold",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "k",
+     "type": "key",
+     "spot": "front_right",
+     "color": "#e0c14a",
+     "scale": 1.0
+    }
+   ],
+   "effect": "flash",
+   "sfx": "pop"
+  },
+  {
+   "id": "s03",
+   "narration": "On Tuesday morning, that key fell straight down a drain.",
+   "set": "street",
+   "time": "day",
+   "camera": {
+    "move": "shake",
+    "framing": "medium",
+    "target": "priya"
+   },
+   "actors": [
+    {
+     "id": "priya",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "angry",
+     "action": "fall",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "k",
+     "type": "key",
+     "spot": "front_right",
+     "color": "#e0c14a",
+     "scale": 1.0
+    }
+   ],
+   "effect": "speed_lines",
+   "sfx": "crack"
+  },
+  {
+   "id": "s04",
+   "narration": "Our janitor, Mister Vance, has one warning. Never argue with the box.",
+   "set": "school_hall",
+   "time": "day",
+   "camera": {
+    "move": "pan_right",
+    "framing": "medium",
+    "target": "mr_vance"
+   },
+   "actors": [
+    {
+     "id": "mr_vance",
+     "spot": "right",
+     "facing": "priya",
+     "emotion": "suspicious",
+     "action": "point",
+     "tint": null
+    },
+    {
+     "id": "priya",
+     "spot": "left",
+     "facing": "mr_vance",
+     "emotion": "neutral",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "bin",
+     "type": "box",
+     "spot": "center",
+     "color": "#c98a3d",
+     "scale": 1.3
+    }
+   ],
+   "effect": "none",
+   "sfx": "none"
+  },
+  {
+   "id": "s05",
+   "narration": "Wednesday it gave me my left shoe. Thursday, a whole birthday cake.",
+   "set": "school_hall",
+   "time": "day",
+   "camera": {
+    "move": "static",
+    "framing": "wide",
+    "target": "set"
+   },
+   "actors": [
+    {
+     "id": "priya",
+     "spot": "left",
+     "facing": "camera",
+     "emotion": "laughing",
+     "action": "hold",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "bin",
+     "type": "box",
+     "spot": "center",
+     "color": "#c98a3d",
+     "scale": 1.3
+    },
+    {
+     "id": "cake",
+     "type": "cake",
+     "spot": "right",
+     "color": "#f4a6c0",
+     "scale": 1.0
+    }
+   ],
+   "effect": "sparkle",
+   "sfx": "sparkle"
+  },
+  {
+   "id": "s06",
+   "narration": "Then came Friday. The box gave me my best friend's phone.",
+   "set": "school_hall",
+   "time": "day",
+   "camera": {
+    "move": "push_in",
+    "framing": "close",
+    "target": "cell"
+   },
+   "actors": [
+    {
+     "id": "priya",
+     "spot": "left",
+     "facing": "camera",
+     "emotion": "scared",
+     "action": "hold",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "cell",
+     "type": "phone",
+     "spot": "center",
+     "color": "#222a35",
+     "scale": 1.0
+    }
+   ],
+   "effect": "dark_vignette",
+   "sfx": "sting"
+  },
+  {
+   "id": "s07",
+   "narration": "Theo was fine. He was right there, eating chips in math class.",
+   "set": "classroom",
+   "time": "day",
+   "camera": {
+    "move": "pan_left",
+    "framing": "medium",
+    "target": "theo"
+   },
+   "actors": [
+    {
+     "id": "theo",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "happy",
+     "action": "sit",
+     "tint": null
+    },
+    {
+     "id": "priya",
+     "spot": "front_left",
+     "facing": "theo",
+     "emotion": "suspicious",
+     "action": "sit",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "type": "table",
+     "spot": "center",
+     "color": "#9c6b3f",
+     "scale": 1.0
+    }
+   ],
+   "effect": "none",
+   "sfx": "pop"
+  },
+  {
+   "id": "s08",
+   "narration": "So I guarded that phone all day. I followed him everywhere.",
+   "set": "school_hall",
+   "time": "day",
+   "camera": {
+    "move": "pan_right",
+    "framing": "wide",
+    "target": "set"
+   },
+   "actors": [
+    {
+     "id": "theo",
+     "spot": "right",
+     "facing": "right",
+     "emotion": "neutral",
+     "action": "walk",
+     "tint": null
+    },
+    {
+     "id": "priya",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "suspicious",
+     "action": "walk",
+     "tint": null
+    }
+   ],
+   "props": [],
+   "effect": "none",
+   "sfx": "footsteps"
+  },
+  {
+   "id": "s09",
+   "narration": "I held his bag. I tied his laces. I tasted his lunch.",
+   "set": "park",
+   "time": "day",
+   "camera": {
+    "move": "static",
+    "framing": "medium",
+    "target": "set"
+   },
+   "actors": [
+    {
+     "id": "theo",
+     "spot": "right",
+     "facing": "priya",
+     "emotion": "shocked",
+     "action": "sit",
+     "tint": null
+    },
+    {
+     "id": "priya",
+     "spot": "left",
+     "facing": "theo",
+     "emotion": "scared",
+     "action": "cower",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "bag",
+     "type": "bucket",
+     "spot": "center",
+     "color": "#4c6ef5",
+     "scale": 1.0
+    }
+   ],
+   "effect": "none",
+   "sfx": "none"
+  },
+  {
+   "id": "s10",
+   "narration": "At sunset, his phone lit up in my hand. One unsent message.",
+   "set": "park",
+   "time": "sunset",
+   "camera": {
+    "move": "push_in",
+    "framing": "close",
+    "target": "cell"
+   },
+   "actors": [
+    {
+     "id": "priya",
+     "spot": "left",
+     "facing": "camera",
+     "emotion": "shocked",
+     "action": "hold",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "cell",
+     "type": "phone",
+     "spot": "center",
+     "color": "#222a35",
+     "scale": 1.0
+    }
+   ],
+   "effect": "flash",
+   "sfx": "bell"
+  },
+  {
+   "id": "s11",
+   "narration": "It said, we move on Saturday, and I don't know how to tell her.",
+   "set": "park",
+   "time": "sunset",
+   "camera": {
+    "move": "static",
+    "framing": "close",
+    "target": "priya"
+   },
+   "actors": [
+    {
+     "id": "priya",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "crying",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [],
+   "effect": "dark_vignette",
+   "sfx": "none"
+  },
+  {
+   "id": "s12",
+   "narration": "The box never cared about the phone. I was about to lose him.",
+   "set": "school_hall",
+   "time": "night",
+   "camera": {
+    "move": "pull_out",
+    "framing": "wide",
+    "target": "bin"
+   },
+   "actors": [
+    {
+     "id": "priya",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "sad",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "bin",
+     "type": "box",
+     "spot": "center",
+     "color": "#c98a3d",
+     "scale": 1.3
+    }
+   ],
+   "effect": "fog",
+   "sfx": "riser"
+  },
+  {
+   "id": "s13",
+   "narration": "Mister Vance said it again. Never argue with the box.",
+   "set": "school_hall",
+   "time": "night",
+   "camera": {
+    "move": "static",
+    "framing": "medium",
+    "target": "mr_vance"
+   },
+   "actors": [
+    {
+     "id": "mr_vance",
+     "spot": "right",
+     "facing": "priya",
+     "emotion": "sad",
+     "action": "idle",
+     "tint": null
+    },
+    {
+     "id": "priya",
+     "spot": "left",
+     "facing": "mr_vance",
+     "emotion": "angry",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "bin",
+     "type": "box",
+     "spot": "center",
+     "color": "#c98a3d",
+     "scale": 1.3
+    }
+   ],
+   "effect": "none",
+   "sfx": "none"
+  },
+  {
+   "id": "s14",
+   "narration": "So I did not argue. I ran to Theo's house and made him a promise.",
+   "set": "street",
+   "time": "night",
+   "camera": {
+    "move": "shake",
+    "framing": "wide",
+    "target": "set"
+   },
+   "actors": [
+    {
+     "id": "priya",
+     "spot": "center",
+     "facing": "right",
+     "emotion": "scared",
+     "action": "run",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "van",
+     "type": "car",
+     "spot": "back_left",
+     "color": "#d9d9d9",
+     "scale": 1.0
+    }
+   ],
+   "effect": "speed_lines",
+   "sfx": "whoosh"
+  },
+  {
+   "id": "s15",
+   "narration": "Every night at eight, we call. No matter how far.",
+   "set": "street",
+   "time": "night",
+   "camera": {
+    "move": "orbit",
+    "framing": "medium",
+    "target": "set"
+   },
+   "actors": [
+    {
+     "id": "priya",
+     "spot": "left",
+     "facing": "theo",
+     "emotion": "happy",
+     "action": "wave",
+     "tint": null
+    },
+    {
+     "id": "theo",
+     "spot": "right",
+     "facing": "priya",
+     "emotion": "crying",
+     "action": "wave",
+     "tint": null
+    }
+   ],
+   "props": [],
+   "effect": "sparkle",
+   "sfx": "sparkle"
+  },
+  {
+   "id": "s16",
+   "narration": "That was a year ago. I checked the box this morning.",
+   "set": "school_hall",
+   "time": "day",
+   "camera": {
+    "move": "push_in",
+    "framing": "medium",
+    "target": "bin"
+   },
+   "actors": [
+    {
+     "id": "priya",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "neutral",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "bin",
+     "type": "box",
+     "spot": "center",
+     "color": "#c98a3d",
+     "scale": 1.3
+    }
+   ],
+   "effect": "none",
+   "sfx": "none"
+  },
+  {
+   "id": "s17",
+   "narration": "For the first time ever, it was empty.",
+   "set": "school_hall",
+   "time": "day",
+   "camera": {
+    "move": "pull_out",
+    "framing": "wide",
+    "target": "bin"
+   },
+   "actors": [
+    {
+     "id": "priya",
+     "spot": "left",
+     "facing": "camera",
+     "emotion": "happy",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "bin",
+     "type": "box",
+     "spot": "center",
+     "color": "#c98a3d",
+     "scale": 1.3
+    }
+   ],
+   "effect": "sparkle",
+   "sfx": "bell"
+  }
+ ]
+}

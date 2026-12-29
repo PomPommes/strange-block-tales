@@ -1,0 +1,695 @@
+{
+ "id": "2026-12-30-table-for-five",
+ "title": "Someone Keeps Setting Our Table for Five",
+ "description": "Sam's family has four people, so who is the fifth plate for?",
+ "tags": [
+  "story",
+  "animation",
+  "shorts"
+ ],
+ "variety": {
+  "rule_family": "extra-guest",
+  "main_setting": "kitchen",
+  "stake": "being-replaced",
+  "twist": "narrator-invited-it",
+  "ending": "intruder-takes-your-place",
+  "narrator_role": "son",
+  "tone": "eerie",
+  "structure": "recorded-evidence"
+ },
+ "music": "tense",
+ "narrator_voice": "male",
+ "cast": [
+  {
+   "id": "sam",
+   "role": "narrator",
+   "voice": "narrator",
+   "scale": 0.8,
+   "skin": "#8d5a3a",
+   "hair": "short",
+   "hair_color": "#111111",
+   "top": "hoodie",
+   "top_color": "#2f9e8f",
+   "bottom_color": "#22303c",
+   "accessory": "none"
+  },
+  {
+   "id": "mom",
+   "role": "other",
+   "voice": "narrator",
+   "scale": 1.1,
+   "skin": "#8d5a3a",
+   "hair": "long",
+   "hair_color": "#22150c",
+   "top": "apron",
+   "top_color": "#8c6239",
+   "bottom_color": "#2d2d33",
+   "accessory": "none"
+  },
+  {
+   "id": "june",
+   "role": "other",
+   "voice": "narrator",
+   "scale": 0.7,
+   "skin": "#9c6644",
+   "hair": "curly",
+   "hair_color": "#241308",
+   "top": "dress",
+   "top_color": "#ffcf33",
+   "bottom_color": "#7d5ba6",
+   "accessory": "bow"
+  },
+  {
+   "id": "guest",
+   "role": "other",
+   "voice": "narrator",
+   "scale": 0.8,
+   "skin": "#c9d3dd",
+   "hair": "hood",
+   "hair_color": "#3a4356",
+   "top": "hoodie",
+   "top_color": "#56627a",
+   "bottom_color": "#2a3040",
+   "accessory": "none"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "narration": "There are four of us, but someone keeps setting the table for five.",
+   "set": "kitchen",
+   "time": "night",
+   "camera": {
+    "move": "push_in",
+    "framing": "wide",
+    "target": "tab"
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "suspicious",
+     "action": "point",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "tab",
+     "type": "table",
+     "spot": "center",
+     "color": "#8b5a2b",
+     "scale": 1.2
+    },
+    {
+     "id": "extra",
+     "type": "chair",
+     "spot": "right",
+     "color": "#5a3b2e",
+     "scale": 1.0
+    }
+   ],
+   "effect": "none",
+   "sfx": "riser"
+  },
+  {
+   "id": "s02",
+   "narration": "One extra plate. One extra fork. One chair, pulled out and waiting.",
+   "set": "kitchen",
+   "time": "night",
+   "camera": {
+    "move": "pan_right",
+    "framing": "medium",
+    "target": "extra"
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "neutral",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "tab",
+     "type": "table",
+     "spot": "center",
+     "color": "#8b5a2b",
+     "scale": 1.2
+    },
+    {
+     "id": "extra",
+     "type": "chair",
+     "spot": "right",
+     "color": "#5a3b2e",
+     "scale": 1.0
+    }
+   ],
+   "effect": "none",
+   "sfx": "knock"
+  },
+  {
+   "id": "s03",
+   "narration": "Mom says it isn't her, and Dad has been gone since spring. My little sister June says the same.",
+   "set": "kitchen",
+   "time": "day",
+   "camera": {
+    "move": "static",
+    "framing": "medium",
+    "target": "set"
+   },
+   "actors": [
+    {
+     "id": "mom",
+     "spot": "left",
+     "facing": "june",
+     "emotion": "suspicious",
+     "action": "idle",
+     "tint": null
+    },
+    {
+     "id": "june",
+     "spot": "right",
+     "facing": "mom",
+     "emotion": "scared",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "tab",
+     "type": "table",
+     "spot": "center",
+     "color": "#8b5a2b",
+     "scale": 1.2
+    }
+   ],
+   "effect": "none",
+   "sfx": "none"
+  },
+  {
+   "id": "s04",
+   "narration": "So we hid every spare plate in the basement and locked the door.",
+   "set": "basement",
+   "time": "day",
+   "camera": {
+    "move": "pan_left",
+    "framing": "wide",
+    "target": "set"
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "smug",
+     "action": "hold",
+     "tint": null
+    },
+    {
+     "id": "june",
+     "spot": "right",
+     "facing": "sam",
+     "emotion": "happy",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "crate",
+     "type": "box",
+     "spot": "center",
+     "color": "#c98a3d",
+     "scale": 1.3
+    }
+   ],
+   "effect": "none",
+   "sfx": "thud"
+  },
+  {
+   "id": "s05",
+   "narration": "Next morning, the fifth plate was back on the table. It was still warm.",
+   "set": "kitchen",
+   "time": "day",
+   "camera": {
+    "move": "push_in",
+    "framing": "close",
+    "target": "dish"
+   },
+   "actors": [
+    {
+     "id": "june",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "shocked",
+     "action": "cower",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "dish",
+     "type": "cake",
+     "spot": "center",
+     "color": "#e9d8a6",
+     "scale": 0.6
+    },
+    {
+     "id": "tab",
+     "type": "table",
+     "spot": "center",
+     "color": "#8b5a2b",
+     "scale": 1.2
+    }
+   ],
+   "effect": "flash",
+   "sfx": "sting"
+  },
+  {
+   "id": "s06",
+   "narration": "Then June started saving half her dinner. She said he gets hungry.",
+   "set": "kitchen",
+   "time": "night",
+   "camera": {
+    "move": "static",
+    "framing": "medium",
+    "target": "june"
+   },
+   "actors": [
+    {
+     "id": "june",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "happy",
+     "action": "sit",
+     "tint": null
+    },
+    {
+     "id": "sam",
+     "spot": "front_left",
+     "facing": "june",
+     "emotion": "shocked",
+     "action": "sit",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "tab",
+     "type": "table",
+     "spot": "center",
+     "color": "#8b5a2b",
+     "scale": 1.2
+    }
+   ],
+   "effect": "none",
+   "sfx": "none"
+  },
+  {
+   "id": "s07",
+   "narration": "Who gets hungry? She pointed at the empty chair.",
+   "set": "kitchen",
+   "time": "night",
+   "camera": {
+    "move": "shake",
+    "framing": "close",
+    "target": "june"
+   },
+   "actors": [
+    {
+     "id": "june",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "neutral",
+     "action": "point",
+     "tint": null
+    },
+    {
+     "id": "sam",
+     "spot": "right",
+     "facing": "june",
+     "emotion": "scared",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "extra",
+     "type": "chair",
+     "spot": "back_right",
+     "color": "#5a3b2e",
+     "scale": 1.0
+    }
+   ],
+   "effect": "dark_vignette",
+   "sfx": "riser"
+  },
+  {
+   "id": "s08",
+   "narration": "That night I left my phone recording beside the fridge.",
+   "set": "kitchen",
+   "time": "night",
+   "camera": {
+    "move": "pull_out",
+    "framing": "medium",
+    "target": "cell"
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "suspicious",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "cell",
+     "type": "phone",
+     "spot": "front_right",
+     "color": "#222a35",
+     "scale": 1.0
+    },
+    {
+     "id": "tab",
+     "type": "table",
+     "spot": "center",
+     "color": "#8b5a2b",
+     "scale": 1.2
+    }
+   ],
+   "effect": "none",
+   "sfx": "pop"
+  },
+  {
+   "id": "s09",
+   "narration": "In the morning I hid under my blanket and pressed play. At three, somebody walked in.",
+   "set": "bedroom",
+   "time": "day",
+   "camera": {
+    "move": "push_in",
+    "framing": "close",
+    "target": "sam"
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "scared",
+     "action": "hold",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "bunk",
+     "type": "bed",
+     "spot": "back_left",
+     "color": "#4a78c2",
+     "scale": 1.0
+    },
+    {
+     "id": "cell",
+     "type": "phone",
+     "spot": "center",
+     "color": "#222a35",
+     "scale": 1.0
+    }
+   ],
+   "effect": "none",
+   "sfx": "footsteps"
+  },
+  {
+   "id": "s10",
+   "narration": "It was me. Eyes shut, fast asleep, carefully laying out the fifth plate.",
+   "set": "kitchen",
+   "time": "night",
+   "camera": {
+    "move": "orbit",
+    "framing": "medium",
+    "target": "sam"
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "neutral",
+     "action": "walk",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "tab",
+     "type": "table",
+     "spot": "center",
+     "color": "#8b5a2b",
+     "scale": 1.2
+    },
+    {
+     "id": "clk",
+     "type": "clock",
+     "spot": "back_left",
+     "color": "#e8e2d0",
+     "scale": 1.0
+    }
+   ],
+   "effect": "fog",
+   "sfx": "none"
+  },
+  {
+   "id": "s11",
+   "narration": "Then sleeping me walked to the front door and opened it.",
+   "set": "living_room",
+   "time": "night",
+   "camera": {
+    "move": "pan_right",
+    "framing": "wide",
+    "target": "front"
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "neutral",
+     "action": "walk",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "front",
+     "type": "door",
+     "spot": "center",
+     "color": "#3f4b6b",
+     "scale": 1.3
+    }
+   ],
+   "effect": "fog",
+   "sfx": "crack"
+  },
+  {
+   "id": "s12",
+   "narration": "I smiled into the dark and said, you can come in now.",
+   "set": "living_room",
+   "time": "night",
+   "camera": {
+    "move": "push_in",
+    "framing": "close",
+    "target": "sam"
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "happy",
+     "action": "wave",
+     "tint": null
+    }
+   ],
+   "props": [],
+   "effect": "dark_vignette",
+   "sfx": "whoosh"
+  },
+  {
+   "id": "s13",
+   "narration": "I ran downstairs. The front door was still wide open.",
+   "set": "living_room",
+   "time": "day",
+   "camera": {
+    "move": "shake",
+    "framing": "wide",
+    "target": "front"
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "spot": "left",
+     "facing": "right",
+     "emotion": "shocked",
+     "action": "run",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "front",
+     "type": "door",
+     "spot": "center",
+     "color": "#3f4b6b",
+     "scale": 1.3
+    }
+   ],
+   "effect": "speed_lines",
+   "sfx": "footsteps"
+  },
+  {
+   "id": "s14",
+   "narration": "In the kitchen, a boy in my old hoodie was eating breakfast.",
+   "set": "kitchen",
+   "time": "day",
+   "camera": {
+    "move": "push_in",
+    "framing": "medium",
+    "target": "guest"
+   },
+   "actors": [
+    {
+     "id": "guest",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "smug",
+     "action": "sit",
+     "tint": null
+    },
+    {
+     "id": "sam",
+     "spot": "front_left",
+     "facing": "guest",
+     "emotion": "shocked",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "tab",
+     "type": "table",
+     "spot": "center",
+     "color": "#8b5a2b",
+     "scale": 1.2
+    }
+   ],
+   "effect": "none",
+   "sfx": "sting"
+  },
+  {
+   "id": "s15",
+   "narration": "Mom kissed the top of his head. She asked me who my new friend was.",
+   "set": "kitchen",
+   "time": "day",
+   "camera": {
+    "move": "static",
+    "framing": "medium",
+    "target": "set"
+   },
+   "actors": [
+    {
+     "id": "mom",
+     "spot": "left",
+     "facing": "guest",
+     "emotion": "happy",
+     "action": "idle",
+     "tint": null
+    },
+    {
+     "id": "guest",
+     "spot": "center",
+     "facing": "mom",
+     "emotion": "happy",
+     "action": "sit",
+     "tint": null
+    },
+    {
+     "id": "sam",
+     "spot": "right",
+     "facing": "mom",
+     "emotion": "crying",
+     "action": "idle",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "tab",
+     "type": "table",
+     "spot": "center",
+     "color": "#8b5a2b",
+     "scale": 1.2
+    }
+   ],
+   "effect": "none",
+   "sfx": "none"
+  },
+  {
+   "id": "s16",
+   "narration": "Tonight the table is still set for five. I just can't find my chair.",
+   "set": "kitchen",
+   "time": "night",
+   "camera": {
+    "move": "pull_out",
+    "framing": "wide",
+    "target": "tab"
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "spot": "front_left",
+     "facing": "camera",
+     "emotion": "scared",
+     "action": "idle",
+     "tint": null
+    },
+    {
+     "id": "guest",
+     "spot": "right",
+     "facing": "camera",
+     "emotion": "smug",
+     "action": "wave",
+     "tint": null
+    }
+   ],
+   "props": [
+    {
+     "id": "tab",
+     "type": "table",
+     "spot": "center",
+     "color": "#8b5a2b",
+     "scale": 1.2
+    },
+    {
+     "id": "extra",
+     "type": "chair",
+     "spot": "back_right",
+     "color": "#5a3b2e",
+     "scale": 1.0
+    }
+   ],
+   "effect": "dark_vignette",
+   "sfx": "bell"
+  }
+ ]
+}
