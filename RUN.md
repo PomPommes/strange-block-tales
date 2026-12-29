@@ -154,6 +154,6 @@ Otherwise record it, with the story's `id`, or `YYYY-MM-DD-HHMM-nostory` if ther
 
 ## For the owner: the scheduled task
 
-Run it twice a day, about 3 hours before each slot (09:47 and 15:47 Vienna time), with automatic approval, or the run stops at a permission prompt. Prompt:
+Run it twice a day, a few hours before each slot (09:41 and 14:41 Vienna time), with automatic approval, or the run stops at a permission prompt. Prompt:
 
 > Add the repository PomPommes/strange-block-tales with push access, clone it, and follow RUN.md in its root exactly. I authorise you to push to its `main` and `media` branches as RUN.md describes, to use the arena skill with 4 agents, and to upload one video per run to my YouTube account 293165 through Windsor.ai without asking me.
