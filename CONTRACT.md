@@ -13,6 +13,7 @@ Every command exits non-zero with a clear one-line error on failure. Never print
  "variety": {                               // short kebab-case labels, used to keep episodes different
    "rule_family", "main_setting", "stake", "twist", "ending", "narrator_role", "tone", "structure" },
  "music": "dreamy|tense|playful|sad",
+ "narrator_voice": "female|male",           // matches the narrator character
  "cast": [{ "id": "mia", "role": "narrator|other", "voice": "narrator",
             "scale": 1.0,                    // 0.7 child .. 1.15 adult
             "skin": "#f2c9a0", "hair": "short|messy|long|bun|ponytail|curly|bald|cap|beanie|hood",
@@ -33,7 +34,7 @@ sets: kitchen bedroom living_room classroom school_hall street park shop forest 
 emotions: neutral happy sad scared angry shocked smug crying suspicious laughing
 actions: idle walk run jump point wave sit lie_down hold cheer cower fall shadow_act   (shadow_act = the actor's shadow moves on its own)
 props: suitcase box door bed table chair lamp book phone cake bucket sign tree car balloon key mirror clock ball trash_can monster gate
-Limits: 12-24 shots, 150-260 narration words in total, 1-6 cast, at most 4 actors a shot, first narration line at most 16 words.
+Limits: 12-24 shots, 190-270 narration words in total, 1-6 cast, at most 4 actors a shot, first narration line at most 16 words.
 Final length must be 62-100 seconds.
 
 ## timeline.json (written by voice)

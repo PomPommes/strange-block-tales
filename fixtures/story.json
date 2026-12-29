@@ -18,6 +18,7 @@
   "structure": "follow-the-mystery"
  },
  "music": "dreamy",
+ "narrator_voice": "male",
  "cast": [
   {
    "id": "leo",
@@ -397,6 +398,30 @@
   },
   {
    "id": "s10",
+   "narration": "I was only four, but I remember her yellow coat, and the sound of the latch.",
+   "set": "forest",
+   "time": "night",
+   "camera": {
+    "move": "push_in",
+    "framing": "medium",
+    "target": "mom"
+   },
+   "actors": [
+    {
+     "id": "mom",
+     "spot": "center",
+     "facing": "away",
+     "emotion": "sad",
+     "action": "walk",
+     "tint": null
+    }
+   ],
+   "props": [],
+   "effect": "dark_vignette",
+   "sfx": "knock"
+  },
+  {
+   "id": "s11",
    "narration": "Dad always said she never looked back.",
    "set": "forest",
    "time": "night",
@@ -420,7 +445,7 @@
    "sfx": "none"
   },
   {
-   "id": "s11",
+   "id": "s12",
    "narration": "Ivy grabbed my sleeve. Our shadows had put the suitcase down, and they were pointing.",
    "set": "forest",
    "time": "night",
@@ -460,7 +485,7 @@
    "sfx": "riser"
   },
   {
-   "id": "s12",
+   "id": "s13",
    "narration": "But there was already a shadow at the gate. A tall one.",
    "set": "forest",
    "time": "night",
@@ -492,7 +517,7 @@
    "sfx": "knock"
   },
   {
-   "id": "s13",
+   "id": "s14",
    "narration": "It had been standing there for six years. Waiting to come home.",
    "set": "forest",
    "time": "night",
@@ -524,7 +549,31 @@
    "sfx": "bell"
   },
   {
-   "id": "s14",
+   "id": "s15",
+   "narration": "Because her shadow had done the thing she was too scared to do. It stayed.",
+   "set": "forest",
+   "time": "night",
+   "camera": {
+    "move": "push_in",
+    "framing": "close",
+    "target": "mom"
+   },
+   "actors": [
+    {
+     "id": "mom",
+     "spot": "center",
+     "facing": "camera",
+     "emotion": "crying",
+     "action": "shadow_act",
+     "tint": null
+    }
+   ],
+   "props": [],
+   "effect": "none",
+   "sfx": "none"
+  },
+  {
+   "id": "s16",
    "narration": "Our shadows weren't packing to leave.",
    "set": "forest",
    "time": "sunset",
@@ -548,8 +597,8 @@
    "sfx": "sparkle"
   },
   {
-   "id": "s15",
-   "narration": "They were packing to bring her back.",
+   "id": "s17",
+   "narration": "They were packing to bring her back. And this morning, there was a knock at our door.",
    "set": "forest",
    "time": "sunset",
    "camera": {

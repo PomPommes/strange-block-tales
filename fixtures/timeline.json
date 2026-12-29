@@ -1,5 +1,5 @@
 {
- "duration": 64.058,
+ "duration": 79.098,
  "words": [
   {
    "w": "In",
@@ -572,358 +572,604 @@
    "shot": "s09"
   },
   {
-   "w": "Dad",
+   "w": "I",
    "start": 39.791,
-   "end": 40.047,
+   "end": 39.963,
    "shot": "s10"
-  },
-  {
-   "w": "always",
-   "start": 40.062,
-   "end": 40.444,
-   "shot": "s10"
-  },
-  {
-   "w": "said",
-   "start": 40.459,
-   "end": 40.757,
-   "shot": "s10"
-  },
-  {
-   "w": "she",
-   "start": 40.772,
-   "end": 41.028,
-   "shot": "s10"
-  },
-  {
-   "w": "never",
-   "start": 41.043,
-   "end": 41.383,
-   "shot": "s10"
-  },
-  {
-   "w": "looked",
-   "start": 41.398,
-   "end": 41.78,
-   "shot": "s10"
-  },
-  {
-   "w": "back.",
-   "start": 41.795,
-   "end": 42.135,
-   "shot": "s10"
-  },
-  {
-   "w": "Ivy",
-   "start": 42.825,
-   "end": 43.081,
-   "shot": "s11"
-  },
-  {
-   "w": "grabbed",
-   "start": 43.096,
-   "end": 43.52,
-   "shot": "s11"
-  },
-  {
-   "w": "my",
-   "start": 43.535,
-   "end": 43.749,
-   "shot": "s11"
-  },
-  {
-   "w": "sleeve.",
-   "start": 43.764,
-   "end": 44.188,
-   "shot": "s11"
-  },
-  {
-   "w": "Our",
-   "start": 44.408,
-   "end": 44.664,
-   "shot": "s11"
-  },
-  {
-   "w": "shadows",
-   "start": 44.679,
-   "end": 45.103,
-   "shot": "s11"
-  },
-  {
-   "w": "had",
-   "start": 45.118,
-   "end": 45.374,
-   "shot": "s11"
-  },
-  {
-   "w": "put",
-   "start": 45.389,
-   "end": 45.645,
-   "shot": "s11"
-  },
-  {
-   "w": "the",
-   "start": 45.66,
-   "end": 45.916,
-   "shot": "s11"
-  },
-  {
-   "w": "suitcase",
-   "start": 45.931,
-   "end": 46.397,
-   "shot": "s11"
-  },
-  {
-   "w": "down,",
-   "start": 46.412,
-   "end": 46.752,
-   "shot": "s11"
-  },
-  {
-   "w": "and",
-   "start": 46.972,
-   "end": 47.228,
-   "shot": "s11"
-  },
-  {
-   "w": "they",
-   "start": 47.243,
-   "end": 47.541,
-   "shot": "s11"
-  },
-  {
-   "w": "were",
-   "start": 47.556,
-   "end": 47.854,
-   "shot": "s11"
-  },
-  {
-   "w": "pointing.",
-   "start": 47.869,
-   "end": 48.377,
-   "shot": "s11"
-  },
-  {
-   "w": "But",
-   "start": 49.067,
-   "end": 49.323,
-   "shot": "s12"
-  },
-  {
-   "w": "there",
-   "start": 49.338,
-   "end": 49.678,
-   "shot": "s12"
   },
   {
    "w": "was",
-   "start": 49.693,
-   "end": 49.949,
+   "start": 39.978,
+   "end": 40.234,
+   "shot": "s10"
+  },
+  {
+   "w": "only",
+   "start": 40.249,
+   "end": 40.547,
+   "shot": "s10"
+  },
+  {
+   "w": "four,",
+   "start": 40.562,
+   "end": 40.902,
+   "shot": "s10"
+  },
+  {
+   "w": "but",
+   "start": 41.122,
+   "end": 41.378,
+   "shot": "s10"
+  },
+  {
+   "w": "I",
+   "start": 41.393,
+   "end": 41.565,
+   "shot": "s10"
+  },
+  {
+   "w": "remember",
+   "start": 41.58,
+   "end": 42.046,
+   "shot": "s10"
+  },
+  {
+   "w": "her",
+   "start": 42.061,
+   "end": 42.317,
+   "shot": "s10"
+  },
+  {
+   "w": "yellow",
+   "start": 42.332,
+   "end": 42.714,
+   "shot": "s10"
+  },
+  {
+   "w": "coat,",
+   "start": 42.729,
+   "end": 43.069,
+   "shot": "s10"
+  },
+  {
+   "w": "and",
+   "start": 43.289,
+   "end": 43.545,
+   "shot": "s10"
+  },
+  {
+   "w": "the",
+   "start": 43.56,
+   "end": 43.816,
+   "shot": "s10"
+  },
+  {
+   "w": "sound",
+   "start": 43.831,
+   "end": 44.171,
+   "shot": "s10"
+  },
+  {
+   "w": "of",
+   "start": 44.186,
+   "end": 44.4,
+   "shot": "s10"
+  },
+  {
+   "w": "the",
+   "start": 44.415,
+   "end": 44.671,
+   "shot": "s10"
+  },
+  {
+   "w": "latch.",
+   "start": 44.686,
+   "end": 45.068,
+   "shot": "s10"
+  },
+  {
+   "w": "Dad",
+   "start": 45.758,
+   "end": 46.014,
+   "shot": "s11"
+  },
+  {
+   "w": "always",
+   "start": 46.029,
+   "end": 46.411,
+   "shot": "s11"
+  },
+  {
+   "w": "said",
+   "start": 46.426,
+   "end": 46.724,
+   "shot": "s11"
+  },
+  {
+   "w": "she",
+   "start": 46.739,
+   "end": 46.995,
+   "shot": "s11"
+  },
+  {
+   "w": "never",
+   "start": 47.01,
+   "end": 47.35,
+   "shot": "s11"
+  },
+  {
+   "w": "looked",
+   "start": 47.365,
+   "end": 47.747,
+   "shot": "s11"
+  },
+  {
+   "w": "back.",
+   "start": 47.762,
+   "end": 48.102,
+   "shot": "s11"
+  },
+  {
+   "w": "Ivy",
+   "start": 48.792,
+   "end": 49.048,
    "shot": "s12"
   },
   {
-   "w": "already",
-   "start": 49.964,
-   "end": 50.388,
+   "w": "grabbed",
+   "start": 49.063,
+   "end": 49.487,
    "shot": "s12"
   },
   {
-   "w": "a",
-   "start": 50.403,
-   "end": 50.575,
+   "w": "my",
+   "start": 49.502,
+   "end": 49.716,
    "shot": "s12"
   },
   {
-   "w": "shadow",
-   "start": 50.59,
-   "end": 50.972,
+   "w": "sleeve.",
+   "start": 49.731,
+   "end": 50.155,
    "shot": "s12"
   },
   {
-   "w": "at",
-   "start": 50.987,
-   "end": 51.201,
+   "w": "Our",
+   "start": 50.375,
+   "end": 50.631,
+   "shot": "s12"
+  },
+  {
+   "w": "shadows",
+   "start": 50.646,
+   "end": 51.07,
+   "shot": "s12"
+  },
+  {
+   "w": "had",
+   "start": 51.085,
+   "end": 51.341,
+   "shot": "s12"
+  },
+  {
+   "w": "put",
+   "start": 51.356,
+   "end": 51.612,
    "shot": "s12"
   },
   {
    "w": "the",
-   "start": 51.216,
-   "end": 51.472,
+   "start": 51.627,
+   "end": 51.883,
    "shot": "s12"
   },
   {
-   "w": "gate.",
-   "start": 51.487,
-   "end": 51.827,
+   "w": "suitcase",
+   "start": 51.898,
+   "end": 52.364,
    "shot": "s12"
   },
   {
-   "w": "A",
-   "start": 52.047,
-   "end": 52.219,
+   "w": "down,",
+   "start": 52.379,
+   "end": 52.719,
    "shot": "s12"
   },
   {
-   "w": "tall",
-   "start": 52.234,
-   "end": 52.532,
+   "w": "and",
+   "start": 52.939,
+   "end": 53.195,
    "shot": "s12"
   },
   {
-   "w": "one.",
-   "start": 52.547,
-   "end": 52.845,
+   "w": "they",
+   "start": 53.21,
+   "end": 53.508,
    "shot": "s12"
   },
   {
-   "w": "It",
-   "start": 53.535,
-   "end": 53.749,
-   "shot": "s13"
+   "w": "were",
+   "start": 53.523,
+   "end": 53.821,
+   "shot": "s12"
   },
   {
-   "w": "had",
-   "start": 53.764,
-   "end": 54.02,
-   "shot": "s13"
+   "w": "pointing.",
+   "start": 53.836,
+   "end": 54.344,
+   "shot": "s12"
   },
   {
-   "w": "been",
-   "start": 54.035,
-   "end": 54.333,
-   "shot": "s13"
-  },
-  {
-   "w": "standing",
-   "start": 54.348,
-   "end": 54.814,
+   "w": "But",
+   "start": 55.034,
+   "end": 55.29,
    "shot": "s13"
   },
   {
    "w": "there",
-   "start": 54.829,
-   "end": 55.169,
+   "start": 55.305,
+   "end": 55.645,
    "shot": "s13"
+  },
+  {
+   "w": "was",
+   "start": 55.66,
+   "end": 55.916,
+   "shot": "s13"
+  },
+  {
+   "w": "already",
+   "start": 55.931,
+   "end": 56.355,
+   "shot": "s13"
+  },
+  {
+   "w": "a",
+   "start": 56.37,
+   "end": 56.542,
+   "shot": "s13"
+  },
+  {
+   "w": "shadow",
+   "start": 56.557,
+   "end": 56.939,
+   "shot": "s13"
+  },
+  {
+   "w": "at",
+   "start": 56.954,
+   "end": 57.168,
+   "shot": "s13"
+  },
+  {
+   "w": "the",
+   "start": 57.183,
+   "end": 57.439,
+   "shot": "s13"
+  },
+  {
+   "w": "gate.",
+   "start": 57.454,
+   "end": 57.794,
+   "shot": "s13"
+  },
+  {
+   "w": "A",
+   "start": 58.014,
+   "end": 58.186,
+   "shot": "s13"
+  },
+  {
+   "w": "tall",
+   "start": 58.201,
+   "end": 58.499,
+   "shot": "s13"
+  },
+  {
+   "w": "one.",
+   "start": 58.514,
+   "end": 58.812,
+   "shot": "s13"
+  },
+  {
+   "w": "It",
+   "start": 59.502,
+   "end": 59.716,
+   "shot": "s14"
+  },
+  {
+   "w": "had",
+   "start": 59.731,
+   "end": 59.987,
+   "shot": "s14"
+  },
+  {
+   "w": "been",
+   "start": 60.002,
+   "end": 60.3,
+   "shot": "s14"
+  },
+  {
+   "w": "standing",
+   "start": 60.315,
+   "end": 60.781,
+   "shot": "s14"
+  },
+  {
+   "w": "there",
+   "start": 60.796,
+   "end": 61.136,
+   "shot": "s14"
   },
   {
    "w": "for",
-   "start": 55.184,
-   "end": 55.44,
-   "shot": "s13"
+   "start": 61.151,
+   "end": 61.407,
+   "shot": "s14"
   },
   {
    "w": "six",
-   "start": 55.455,
-   "end": 55.711,
-   "shot": "s13"
+   "start": 61.422,
+   "end": 61.678,
+   "shot": "s14"
   },
   {
    "w": "years.",
-   "start": 55.726,
-   "end": 56.108,
-   "shot": "s13"
+   "start": 61.693,
+   "end": 62.075,
+   "shot": "s14"
   },
   {
    "w": "Waiting",
-   "start": 56.328,
-   "end": 56.752,
-   "shot": "s13"
+   "start": 62.295,
+   "end": 62.719,
+   "shot": "s14"
   },
   {
    "w": "to",
-   "start": 56.767,
-   "end": 56.981,
-   "shot": "s13"
+   "start": 62.734,
+   "end": 62.948,
+   "shot": "s14"
   },
   {
    "w": "come",
-   "start": 56.996,
-   "end": 57.294,
-   "shot": "s13"
+   "start": 62.963,
+   "end": 63.261,
+   "shot": "s14"
   },
   {
    "w": "home.",
-   "start": 57.309,
-   "end": 57.649,
-   "shot": "s13"
-  },
-  {
-   "w": "Our",
-   "start": 58.339,
-   "end": 58.595,
+   "start": 63.276,
+   "end": 63.616,
    "shot": "s14"
   },
   {
-   "w": "shadows",
-   "start": 58.61,
-   "end": 59.034,
-   "shot": "s14"
-  },
-  {
-   "w": "weren't",
-   "start": 59.049,
-   "end": 59.473,
-   "shot": "s14"
-  },
-  {
-   "w": "packing",
-   "start": 59.488,
-   "end": 59.912,
-   "shot": "s14"
-  },
-  {
-   "w": "to",
-   "start": 59.927,
-   "end": 60.141,
-   "shot": "s14"
-  },
-  {
-   "w": "leave.",
-   "start": 60.156,
-   "end": 60.538,
-   "shot": "s14"
-  },
-  {
-   "w": "They",
-   "start": 61.228,
-   "end": 61.526,
-   "shot": "s15"
-  },
-  {
-   "w": "were",
-   "start": 61.541,
-   "end": 61.839,
-   "shot": "s15"
-  },
-  {
-   "w": "packing",
-   "start": 61.854,
-   "end": 62.278,
-   "shot": "s15"
-  },
-  {
-   "w": "to",
-   "start": 62.293,
-   "end": 62.507,
-   "shot": "s15"
-  },
-  {
-   "w": "bring",
-   "start": 62.522,
-   "end": 62.862,
+   "w": "Because",
+   "start": 64.306,
+   "end": 64.73,
    "shot": "s15"
   },
   {
    "w": "her",
-   "start": 62.877,
-   "end": 63.133,
+   "start": 64.745,
+   "end": 65.001,
    "shot": "s15"
   },
   {
-   "w": "back.",
-   "start": 63.148,
-   "end": 63.488,
+   "w": "shadow",
+   "start": 65.016,
+   "end": 65.398,
    "shot": "s15"
+  },
+  {
+   "w": "had",
+   "start": 65.413,
+   "end": 65.669,
+   "shot": "s15"
+  },
+  {
+   "w": "done",
+   "start": 65.684,
+   "end": 65.982,
+   "shot": "s15"
+  },
+  {
+   "w": "the",
+   "start": 65.997,
+   "end": 66.253,
+   "shot": "s15"
+  },
+  {
+   "w": "thing",
+   "start": 66.268,
+   "end": 66.608,
+   "shot": "s15"
+  },
+  {
+   "w": "she",
+   "start": 66.623,
+   "end": 66.879,
+   "shot": "s15"
+  },
+  {
+   "w": "was",
+   "start": 66.894,
+   "end": 67.15,
+   "shot": "s15"
+  },
+  {
+   "w": "too",
+   "start": 67.165,
+   "end": 67.421,
+   "shot": "s15"
+  },
+  {
+   "w": "scared",
+   "start": 67.436,
+   "end": 67.818,
+   "shot": "s15"
+  },
+  {
+   "w": "to",
+   "start": 67.833,
+   "end": 68.047,
+   "shot": "s15"
+  },
+  {
+   "w": "do.",
+   "start": 68.062,
+   "end": 68.318,
+   "shot": "s15"
+  },
+  {
+   "w": "It",
+   "start": 68.538,
+   "end": 68.752,
+   "shot": "s15"
+  },
+  {
+   "w": "stayed.",
+   "start": 68.767,
+   "end": 69.191,
+   "shot": "s15"
+  },
+  {
+   "w": "Our",
+   "start": 69.881,
+   "end": 70.137,
+   "shot": "s16"
+  },
+  {
+   "w": "shadows",
+   "start": 70.152,
+   "end": 70.576,
+   "shot": "s16"
+  },
+  {
+   "w": "weren't",
+   "start": 70.591,
+   "end": 71.015,
+   "shot": "s16"
+  },
+  {
+   "w": "packing",
+   "start": 71.03,
+   "end": 71.454,
+   "shot": "s16"
+  },
+  {
+   "w": "to",
+   "start": 71.469,
+   "end": 71.683,
+   "shot": "s16"
+  },
+  {
+   "w": "leave.",
+   "start": 71.698,
+   "end": 72.08,
+   "shot": "s16"
+  },
+  {
+   "w": "They",
+   "start": 72.77,
+   "end": 73.068,
+   "shot": "s17"
+  },
+  {
+   "w": "were",
+   "start": 73.083,
+   "end": 73.381,
+   "shot": "s17"
+  },
+  {
+   "w": "packing",
+   "start": 73.396,
+   "end": 73.82,
+   "shot": "s17"
+  },
+  {
+   "w": "to",
+   "start": 73.835,
+   "end": 74.049,
+   "shot": "s17"
+  },
+  {
+   "w": "bring",
+   "start": 74.064,
+   "end": 74.404,
+   "shot": "s17"
+  },
+  {
+   "w": "her",
+   "start": 74.419,
+   "end": 74.675,
+   "shot": "s17"
+  },
+  {
+   "w": "back.",
+   "start": 74.69,
+   "end": 75.03,
+   "shot": "s17"
+  },
+  {
+   "w": "And",
+   "start": 75.25,
+   "end": 75.506,
+   "shot": "s17"
+  },
+  {
+   "w": "this",
+   "start": 75.521,
+   "end": 75.819,
+   "shot": "s17"
+  },
+  {
+   "w": "morning,",
+   "start": 75.834,
+   "end": 76.3,
+   "shot": "s17"
+  },
+  {
+   "w": "there",
+   "start": 76.52,
+   "end": 76.86,
+   "shot": "s17"
+  },
+  {
+   "w": "was",
+   "start": 76.875,
+   "end": 77.131,
+   "shot": "s17"
+  },
+  {
+   "w": "a",
+   "start": 77.146,
+   "end": 77.318,
+   "shot": "s17"
+  },
+  {
+   "w": "knock",
+   "start": 77.333,
+   "end": 77.673,
+   "shot": "s17"
+  },
+  {
+   "w": "at",
+   "start": 77.688,
+   "end": 77.902,
+   "shot": "s17"
+  },
+  {
+   "w": "our",
+   "start": 77.917,
+   "end": 78.173,
+   "shot": "s17"
+  },
+  {
+   "w": "door.",
+   "start": 78.188,
+   "end": 78.528,
+   "shot": "s17"
   }
  ],
  "shots": [
@@ -975,32 +1221,42 @@
   {
    "id": "s10",
    "start": 39.671,
-   "end": 42.705
+   "end": 45.638
   },
   {
    "id": "s11",
-   "start": 42.705,
-   "end": 48.947
+   "start": 45.638,
+   "end": 48.672
   },
   {
    "id": "s12",
-   "start": 48.947,
-   "end": 53.415
+   "start": 48.672,
+   "end": 54.914
   },
   {
    "id": "s13",
-   "start": 53.415,
-   "end": 58.219
+   "start": 54.914,
+   "end": 59.382
   },
   {
    "id": "s14",
-   "start": 58.219,
-   "end": 61.108
+   "start": 59.382,
+   "end": 64.186
   },
   {
    "id": "s15",
-   "start": 61.108,
-   "end": 64.058
+   "start": 64.186,
+   "end": 69.761
+  },
+  {
+   "id": "s16",
+   "start": 69.761,
+   "end": 72.65
+  },
+  {
+   "id": "s17",
+   "start": 72.65,
+   "end": 79.098
   }
  ]
 }
