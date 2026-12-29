@@ -1,1 +1,639 @@
-{"episodes": []}
+{
+ "episodes": [
+  {
+   "id": "2026-12-31-monster-pays-rent",
+   "title": "The Monster Under My Bed Pays Rent",
+   "status": "uploading",
+   "mode": "review",
+   "slot": "2026-12-30T13:00:00+01:00",
+   "claimed_at": "2026-12-29T19:03:49+01:00",
+   "story": {
+    "id": "2026-12-31-monster-pays-rent",
+    "title": "The Monster Under My Bed Pays Rent",
+    "description": "Nia's monster pays rent in buttons and keys, and now he says he needs a bigger room.",
+    "tags": [
+     "story",
+     "animation",
+     "shorts"
+    ],
+    "variety": {
+     "rule_family": "monster-tenant",
+     "main_setting": "bedroom",
+     "stake": "own-bedroom",
+     "twist": "second-tenant",
+     "ending": "new-duty",
+     "narrator_role": "landlord",
+     "tone": "playful",
+     "structure": "negotiation"
+    },
+    "music": "playful",
+    "narrator_voice": "female",
+    "cast": [
+     {
+      "id": "nia",
+      "role": "narrator",
+      "voice": "narrator",
+      "scale": 0.75,
+      "skin": "#f7d7bd",
+      "hair": "ponytail",
+      "hair_color": "#e8c35a",
+      "top": "tshirt",
+      "top_color": "#e5484d",
+      "bottom_color": "#31589c",
+      "accessory": "bow"
+     },
+     {
+      "id": "gran",
+      "role": "other",
+      "voice": "narrator",
+      "scale": 1.0,
+      "skin": "#eec3a0",
+      "hair": "bun",
+      "hair_color": "#d8d8d8",
+      "top": "apron",
+      "top_color": "#5fa8d3",
+      "bottom_color": "#6b5b4d",
+      "accessory": "glasses"
+     }
+    ],
+    "shots": [
+     {
+      "id": "s01",
+      "narration": "The monster under my bed pays rent, and yesterday he complained.",
+      "set": "bedroom",
+      "time": "night",
+      "camera": {
+       "move": "push_in",
+       "framing": "wide",
+       "target": "bunk"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "left",
+        "facing": "right",
+        "emotion": "smug",
+        "action": "point",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "bunk",
+        "type": "bed",
+        "spot": "center",
+        "color": "#4a78c2",
+        "scale": 1.2
+       },
+       {
+        "id": "gus",
+        "type": "monster",
+        "spot": "right",
+        "color": "#7b4fb0",
+        "scale": 1.0
+       }
+      ],
+      "effect": "none",
+      "sfx": "thud"
+     },
+     {
+      "id": "s02",
+      "narration": "His name is Gus. Every Sunday he pays me three shiny buttons.",
+      "set": "bedroom",
+      "time": "night",
+      "camera": {
+       "move": "static",
+       "framing": "medium",
+       "target": "gus"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "left",
+        "facing": "right",
+        "emotion": "happy",
+        "action": "hold",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "gus",
+        "type": "monster",
+        "spot": "right",
+        "color": "#7b4fb0",
+        "scale": 1.0
+       }
+      ],
+      "effect": "sparkle",
+      "sfx": "sparkle"
+     },
+     {
+      "id": "s03",
+      "narration": "In return he gets all the dark, all the dust, and one warm sock a month.",
+      "set": "bedroom",
+      "time": "night",
+      "camera": {
+       "move": "pan_right",
+       "framing": "medium",
+       "target": "set"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "left",
+        "facing": "right",
+        "emotion": "neutral",
+        "action": "sit",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "bunk",
+        "type": "bed",
+        "spot": "center",
+        "color": "#4a78c2",
+        "scale": 1.2
+       },
+       {
+        "id": "gus",
+        "type": "monster",
+        "spot": "right",
+        "color": "#7b4fb0",
+        "scale": 1.0
+       }
+      ],
+      "effect": "none",
+      "sfx": "none"
+     },
+     {
+      "id": "s04",
+      "narration": "Now he wants a bigger room. I crossed my arms and said, absolutely not.",
+      "set": "bedroom",
+      "time": "night",
+      "camera": {
+       "move": "shake",
+       "framing": "close",
+       "target": "nia"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "center",
+        "facing": "camera",
+        "emotion": "angry",
+        "action": "idle",
+        "tint": null
+       }
+      ],
+      "props": [],
+      "effect": "speed_lines",
+      "sfx": "sting"
+     },
+     {
+      "id": "s05",
+      "narration": "Gus raised his offer. Six buttons, and a key to something.",
+      "set": "bedroom",
+      "time": "night",
+      "camera": {
+       "move": "push_in",
+       "framing": "close",
+       "target": "k"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "left",
+        "facing": "right",
+        "emotion": "suspicious",
+        "action": "idle",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "k",
+        "type": "key",
+        "spot": "center",
+        "color": "#e0c14a",
+        "scale": 1.4
+       },
+       {
+        "id": "gus",
+        "type": "monster",
+        "spot": "right",
+        "color": "#7b4fb0",
+        "scale": 1.0
+       }
+      ],
+      "effect": "none",
+      "sfx": "bell"
+     },
+     {
+      "id": "s06",
+      "narration": "Then weird things started happening. My night light marched itself under the bed.",
+      "set": "bedroom",
+      "time": "night",
+      "camera": {
+       "move": "pull_out",
+       "framing": "wide",
+       "target": "l"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "left",
+        "facing": "right",
+        "emotion": "shocked",
+        "action": "point",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "bunk",
+        "type": "bed",
+        "spot": "center",
+        "color": "#4a78c2",
+        "scale": 1.2
+       },
+       {
+        "id": "l",
+        "type": "lamp",
+        "spot": "center",
+        "color": "#ffd866",
+        "scale": 1.0
+       }
+      ],
+      "effect": "flash",
+      "sfx": "pop"
+     },
+     {
+      "id": "s07",
+      "narration": "My picture book vanished. So did half a birthday cake.",
+      "set": "kitchen",
+      "time": "day",
+      "camera": {
+       "move": "pan_left",
+       "framing": "medium",
+       "target": "set"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "left",
+        "facing": "right",
+        "emotion": "shocked",
+        "action": "idle",
+        "tint": null
+       },
+       {
+        "id": "gran",
+        "spot": "right",
+        "facing": "nia",
+        "emotion": "suspicious",
+        "action": "point",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "cake",
+        "type": "cake",
+        "spot": "center",
+        "color": "#f4a6c0",
+        "scale": 1.0
+       }
+      ],
+      "effect": "none",
+      "sfx": "whoosh"
+     },
+     {
+      "id": "s08",
+      "narration": "Gran just smiled into her tea. She said tenants only do that for one reason.",
+      "set": "kitchen",
+      "time": "day",
+      "camera": {
+       "move": "static",
+       "framing": "medium",
+       "target": "gran"
+      },
+      "actors": [
+       {
+        "id": "gran",
+        "spot": "center",
+        "facing": "camera",
+        "emotion": "smug",
+        "action": "idle",
+        "tint": null
+       }
+      ],
+      "props": [],
+      "effect": "none",
+      "sfx": "none"
+     },
+     {
+      "id": "s09",
+      "narration": "At midnight I grabbed a flashlight, held my breath, and crawled all the way under there.",
+      "set": "bedroom",
+      "time": "night",
+      "camera": {
+       "move": "push_in",
+       "framing": "medium",
+       "target": "bunk"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "left",
+        "facing": "right",
+        "emotion": "scared",
+        "action": "lie_down",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "bunk",
+        "type": "bed",
+        "spot": "center",
+        "color": "#4a78c2",
+        "scale": 1.2
+       }
+      ],
+      "effect": "dark_vignette",
+      "sfx": "riser"
+     },
+     {
+      "id": "s10",
+      "narration": "Gus was reading my book, very softly, to something very small.",
+      "set": "basement",
+      "time": "night",
+      "camera": {
+       "move": "static",
+       "framing": "wide",
+       "target": "gus"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "left",
+        "facing": "right",
+        "emotion": "shocked",
+        "action": "cower",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "gus",
+        "type": "monster",
+        "spot": "right",
+        "color": "#7b4fb0",
+        "scale": 1.3
+       },
+       {
+        "id": "tiny",
+        "type": "monster",
+        "spot": "center",
+        "color": "#f08a5d",
+        "scale": 0.5
+       },
+       {
+        "id": "l",
+        "type": "lamp",
+        "spot": "back_right",
+        "color": "#ffd866",
+        "scale": 1.0
+       }
+      ],
+      "effect": "fog",
+      "sfx": "none"
+     },
+     {
+      "id": "s11",
+      "narration": "He didn't want a bigger room. He wanted a second bed.",
+      "set": "basement",
+      "time": "night",
+      "camera": {
+       "move": "orbit",
+       "framing": "medium",
+       "target": "tiny"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "left",
+        "facing": "right",
+        "emotion": "neutral",
+        "action": "idle",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "tiny",
+        "type": "monster",
+        "spot": "center",
+        "color": "#f08a5d",
+        "scale": 0.5
+       },
+       {
+        "id": "gus",
+        "type": "monster",
+        "spot": "right",
+        "color": "#7b4fb0",
+        "scale": 1.0
+       }
+      ],
+      "effect": "sparkle",
+      "sfx": "sparkle"
+     },
+     {
+      "id": "s12",
+      "narration": "His daughter is scared of the dark. Yes, a monster.",
+      "set": "basement",
+      "time": "night",
+      "camera": {
+       "move": "push_in",
+       "framing": "close",
+       "target": "tiny"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "left",
+        "facing": "right",
+        "emotion": "laughing",
+        "action": "idle",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "tiny",
+        "type": "monster",
+        "spot": "center",
+        "color": "#f08a5d",
+        "scale": 0.6
+       }
+      ],
+      "effect": "none",
+      "sfx": "pop"
+     },
+     {
+      "id": "s13",
+      "narration": "So we signed a new deal. I donated my old doll bed.",
+      "set": "bedroom",
+      "time": "day",
+      "camera": {
+       "move": "static",
+       "framing": "medium",
+       "target": "d"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "left",
+        "facing": "right",
+        "emotion": "happy",
+        "action": "hold",
+        "tint": null
+       },
+       {
+        "id": "gran",
+        "spot": "right",
+        "facing": "nia",
+        "emotion": "happy",
+        "action": "cheer",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "d",
+        "type": "bed",
+        "spot": "center",
+        "color": "#f4a6c0",
+        "scale": 0.6
+       }
+      ],
+      "effect": "none",
+      "sfx": "none"
+     },
+     {
+      "id": "s14",
+      "narration": "Gran helped me hang the lamp. The buttons stopped, because family stays free.",
+      "set": "bedroom",
+      "time": "day",
+      "camera": {
+       "move": "pan_right",
+       "framing": "wide",
+       "target": "set"
+      },
+      "actors": [
+       {
+        "id": "gran",
+        "spot": "right",
+        "facing": "nia",
+        "emotion": "happy",
+        "action": "hold",
+        "tint": null
+       },
+       {
+        "id": "nia",
+        "spot": "left",
+        "facing": "gran",
+        "emotion": "happy",
+        "action": "jump",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "bunk",
+        "type": "bed",
+        "spot": "center",
+        "color": "#4a78c2",
+        "scale": 1.2
+       },
+       {
+        "id": "l",
+        "type": "lamp",
+        "spot": "back_right",
+        "color": "#ffd866",
+        "scale": 1.0
+       }
+      ],
+      "effect": "sparkle",
+      "sfx": "bell"
+     },
+     {
+      "id": "s15",
+      "narration": "Now every night, somebody tiny asks me to check on top of the bed.",
+      "set": "bedroom",
+      "time": "night",
+      "camera": {
+       "move": "pull_out",
+       "framing": "wide",
+       "target": "bunk"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "center",
+        "facing": "camera",
+        "emotion": "happy",
+        "action": "lie_down",
+        "tint": null
+       }
+      ],
+      "props": [
+       {
+        "id": "bunk",
+        "type": "bed",
+        "spot": "center",
+        "color": "#4a78c2",
+        "scale": 1.2
+       },
+       {
+        "id": "tiny",
+        "type": "monster",
+        "spot": "left",
+        "color": "#f08a5d",
+        "scale": 0.5
+       }
+      ],
+      "effect": "none",
+      "sfx": "none"
+     },
+     {
+      "id": "s16",
+      "narration": "For monsters. I always look. That's my job now.",
+      "set": "bedroom",
+      "time": "night",
+      "camera": {
+       "move": "push_in",
+       "framing": "close",
+       "target": "nia"
+      },
+      "actors": [
+       {
+        "id": "nia",
+        "spot": "center",
+        "facing": "camera",
+        "emotion": "smug",
+        "action": "wave",
+        "tint": null
+       }
+      ],
+      "props": [],
+      "effect": "dark_vignette",
+      "sfx": "thud"
+     }
+    ]
+   }
+  }
+ ]
+}
