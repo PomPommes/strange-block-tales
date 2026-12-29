@@ -53,5 +53,5 @@ build:  python3 build/make.py story.json                    -> out/<id>/final.mp
 
 ## Content rules
 Original characters, names and plots. No Roblox avatars, faces, hair assets, logo or name, and no other brand or known character.
-For teens and up: spooky and funny is fine; no gore, sexual content, self-harm, real people or dangerous acts viewers could copy.
+For teens and up, PG-13 and safe for YouTube ads: light horror is welcome (eerie, tense, implied threat). No gore, blood, visible injury, sexual content, self-harm, weapons used on people, real people, or dangerous acts viewers could copy. Tone varies between episodes.
 Every episode must be a genuinely different story, not the same plot with a new rule.
