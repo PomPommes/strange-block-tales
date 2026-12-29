@@ -34,7 +34,7 @@ sets: kitchen bedroom living_room classroom school_hall street park shop forest 
 emotions: neutral happy sad scared angry shocked smug crying suspicious laughing
 actions: idle walk run jump point wave sit lie_down hold cheer cower fall shadow_act   (shadow_act = the actor's shadow moves on its own)
 props: suitcase box door bed table chair lamp book phone cake bucket sign tree car balloon key mirror clock ball trash_can monster gate
-Limits: 12-24 shots, 190-270 narration words in total, 1-6 cast, at most 4 actors a shot, first narration line at most 16 words.
+Limits: 12-24 shots, 190-270 narration words in total, 1-6 cast, at most 3 actors a shot, one per side (left, center, right; back_left counts as left), first narration line at most 16 words.
 Final length must be 62-100 seconds.
 
 ## timeline.json (written by voice)

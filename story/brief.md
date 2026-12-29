@@ -75,7 +75,7 @@ Shortened example (a real episode has 12-24 shots; do not reuse this story):
 
 ### Limits (a program rejects the episode if any is broken)
 - id: "{{DATE}}-" plus a short slug, only a-z, 0-9 and hyphens, at most 60 characters.
-- 12-24 shots; 1-6 cast; at most 4 actors and 6 props per shot.
+- 12-24 shots; 1-6 cast; at most 3 actors and 6 props per shot. Actors in one shot must stand on different sides (left, center, right): back_left and front_left both count as left, because one would hide the other.
 - Narration 190-270 words in total and 62-100 seconds spoken (about 178 words a minute, pauses included). **Aim for 205-240 words in 16-20 shots.**
 - First shot's narration at most 16 words; every other shot at most 25.
 - At least 3 different sets, 4 different emotions and 3 different camera moves.

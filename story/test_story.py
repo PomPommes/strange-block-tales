@@ -68,6 +68,7 @@ class Format(unittest.TestCase):
             (set_path(shot + ["actors", 0, "emotion"], ["x"]), "emotion"),
             (set_path(shot + ["props", 0, "type"], "gun"), "type"),
             (set_path(shot + ["sfx"], "boom"), "sfx"),
+            (set_path(["shots", 5, "actors", 1, "spot"], "back_left"), "one would hide the other"),
             (set_path(["shots", 0, "narration"], "word " * 17), "opening line"),
             (set_path(shot + ["narration"], "word " * 130), "allowed 190-270"),
             (set_path(["variety", "tone"], "Very Sad"), "kebab-case"),

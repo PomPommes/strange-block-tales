@@ -12,7 +12,7 @@ MAX_WORD_COSINE = 0.35       # bag of content words; unrelated samples score abo
 
 WPM = 178  # the real narrator, pauses included (voice/speak.py can stretch or squeeze by 8%)
 MIN_SECONDS, MAX_SECONDS = 62, 100
-SHOTS, WORDS, CAST, MAX_ACTORS = (12, 24), (190, 270), (1, 6), 4
+SHOTS, WORDS, CAST, MAX_ACTORS = (12, 24), (190, 270), (1, 6), 3
 MAX_FIRST_LINE, MAX_SHOT_WORDS, MAX_WORD_CHARS, MAX_PROPS = 16, 25, 24, 6
 MIN_SETS, MIN_EMOTIONS, MIN_MOVES = 3, 4, 3
 MAX_BYTES = 200_000
@@ -313,6 +313,7 @@ def check_format(s):
         actors = [obj(a, "id spot facing emotion action tint", f"{w}.actors[{j}]")
                   for j, a in enumerate(arr(sh["actors"], 0, MAX_ACTORS, f"{w}.actors") if "actors" in sh else [])]
         here = [a["id"] for a in actors if isinstance(a.get("id"), str)]
+        lanes = set()
         for j, a in enumerate(actors):
             aw = f"{w}.actors[{j}]"
             aid = a.get("id")
@@ -320,7 +321,11 @@ def check_format(s):
                 say(f"{aw}.id: {str(aid)[:30]!r} is not in the cast")
             elif here.count(aid) > 1:
                 say(f"{aw}.id: '{aid}' appears twice in this shot")
-            one(a, "spot", SPOTS, aw)
+            spot = one(a, "spot", SPOTS, aw)
+            lane = spot and spot.replace("back_", "").replace("front_", "")  # one lane = one behind the other on screen
+            if lane and lane in lanes:
+                say(f"{aw}.spot: another actor already stands on the {lane} side, so one would hide the other")
+            lanes.add(lane)
             facing = a.get("facing")
             if "facing" in a and facing not in FACINGS and (facing not in here or facing == aid):
                 say(f"{aw}.facing: {str(facing)[:30]!r} is not camera|left|right|away or another actor in this shot")
