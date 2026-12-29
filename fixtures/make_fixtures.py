@@ -12,7 +12,7 @@ R=[ # narration,set,time,(move,framing,target),actors,props,effect,sfx
 ("Then she showed me her shadow. It was holding a map.","kitchen","day",("push_in","close","ivy"),[a("ivy","center","sad","shadow_act")],[],"flash","whoosh"),
 ("So that night we followed them. Two shadows, walking without us.","street","night",("pan_left","wide","set"),[a("leo","left","scared","walk","right"),a("ivy","right","scared","walk","right")],[],"fog","footsteps"),
 ("They stopped at the old gate, where our mom left six years ago.","forest","night",("pull_out","wide","g"),[a("leo","front_left","sad","idle","away"),a("ivy","front_right","sad","idle","away")],[p("g","gate","center","#444a55",1.2)],"fog","none"),
-("I was only four, but I remember her yellow coat, and the sound of the latch.","forest","night",("push_in","medium","mom"),[a("mom","center","sad","walk","away")],[],"dark_vignette","knock"),
+("I was only four, but I remember her red dress, and the sound of the latch.","forest","night",("push_in","medium","mom"),[a("mom","center","sad","walk","away")],[],"dark_vignette","knock"),
 ("Dad always said she never looked back.","forest","night",("static","close","leo"),[a("leo","center","crying")],[],"none","none"),
 ("Ivy grabbed my sleeve. Our shadows had put the suitcase down, and they were pointing.","forest","night",("pan_right","medium","set"),[a("leo","left","shocked","shadow_act","right"),a("ivy","right","scared","point","left")],[p("case","suitcase","center")],"none","riser"),
 ("But there was already a shadow at the gate. A tall one.","forest","night",("push_in","medium","g"),[a("ivy","left","shocked","point","right")],[p("g","gate","center","#444a55",1.2)],"dark_vignette","knock"),
