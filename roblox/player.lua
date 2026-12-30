@@ -14,7 +14,7 @@ local cover = Instance.new("Frame"); cover.Size = UDim2.fromScale(1, 1); cover.B
 local rad, sin, abs = math.rad, math.sin, math.abs
 local SPOT = {left = {-2.5, 0}, center = {0, 0}, right = {2.5, 0}, back_left = {-2.7, -3}, back_right = {2.7, -3}, front_left = {-2.6, 1.6}, front_right = {2.6, 1.6}}
 local TIME = {
-	day = {13.5, 2.4, Color3.fromRGB(150, 150, 160)}, sunset = {17.7, 2, Color3.fromRGB(150, 115, 125)}, night = {23.5, 1.2, Color3.fromRGB(105, 110, 165)}}
+	day = {13.5, 2, Color3.fromRGB(140, 140, 150), Color3.fromRGB(199, 215, 235)}, sunset = {17.4, 1.3, Color3.fromRGB(130, 100, 115), Color3.fromRGB(255, 170, 140)}, night = {18.9, .5, Color3.fromRGB(95, 100, 150), Color3.fromRGB(70, 80, 150)}}
 
 -- faces: flat shapes on a thin plate in front of the head
 local FACE = { -- eye height, pupil size, brow tilt, brow y, mouth, tears
@@ -44,7 +44,7 @@ local function setFace(rig, emotion)
 			box(g, x, .43, .2 * f[2], math.min(f[1] * .8, .2 * f[2] * 1.25), INK, .5)
 			box(g, x - .02, .39, .04, .04, Color3.new(1, 1, 1), .5)
 		else eye.BackgroundColor3 = INK end
-		box(g, x, f[4], .24, .055, INK, .4, side * f[3])
+		box(g, x, f[4], .24, .055, INK, .4, -side * f[3])
 		if f[6] then box(g, x, .72, .06, .3, Color3.fromRGB(110, 190, 255), .5) end
 	end
 	if f[5] == "flat" then box(g, .5, .75, .24, .045, INK, .5)
@@ -102,7 +102,7 @@ local function begin(i)
 	local origin = set.PrimaryPart.CFrame
 	local tm = TIME[shot.time]
 	Lighting.ClockTime, Lighting.Brightness, Lighting.Ambient, Lighting.OutdoorAmbient = tm[1], tm[2], tm[3], tm[3]
-	local fog = Lighting:FindFirstChildOfClass("Atmosphere"); if fog then fog.Density = shot.effect == "fog" and .5 or .25 end
+	local fog = Lighting:FindFirstChildOfClass("Atmosphere"); if fog then fog.Density = shot.effect == "fog" and .45 or .3; fog.Color = tm[4]; fog.Decay = tm[4]; fog.Haze = shot.time == "night" and 1.5 or .5 end
 	for _, p in workspace.Props:GetChildren() do p:PivotTo(CFrame.new(0, -500, 0)) end
 	local pos, xs, focus = {}, {}, nil
 	for _, a in shot.actors do pos[a.id] = SPOT[a.spot] end
@@ -159,8 +159,10 @@ local function frame(c, t)
 end
 
 game:GetService("ContentProvider"):PreloadAsync({rigs, sets, workspace.Props})
-local c = begin(1); frame(c, 0)
-task.wait(4)
+local c
+for i = 1, #data.shots do c = begin(i); frame(c, data.times[i][1]); task.wait(.35) end   -- warm-up: lights and textures are ready before the take
+c = begin(1); frame(c, 0)
+task.wait(2)
 cover.BackgroundColor3 = Color3.new(0, 1, 0); task.wait(1)
 local start, i = os.clock(), 1
 cover.Visible = false

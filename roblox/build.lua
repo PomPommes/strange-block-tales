@@ -55,7 +55,7 @@ end
 local function at(i) return Vector3.new(i * 400, 0, 0) end
 start("bedroom", setsF, at(1)); room("8f86c9", "a8744a", M.WoodPlanks, "e9e4f5"); window(0, 9.5, "27356b")
 P(0, .06, 1, 11, .12, 9, "6a3fb0", M.Fabric); P(8, 1.4, -4, 7, 2, 9, "7a4b2a", M.Wood); P(8, 2.7, -3.4, 6.6, .8, 7.6, "3b7dd8", M.Fabric); P(8, 3.3, -7, 5, .9, 1.8, "ffffff", M.Fabric)
-P(-7, 6.8, -8, 6, .3, 1.6, "7a4b2a", M.Wood); books(-9.6, 6.8, -8, 10); P(-6.5, 1.8, -7, 4, 3.6, 2.4, "c98a55", M.Wood); lamp(-6.5, 4.4, -7, "ffd9a0", 26, 1.4)
+P(-7, 6.8, -8, 6, .3, 1.6, "7a4b2a", M.Wood); books(-9.6, 6.8, -8, 10); P(-6.5, 1.8, -7, 4, 3.6, 2.4, "c98a55", M.Wood); lamp(-6.5, 4.4, -7, "ffd9a0", 26, .8)
 P(5, 12, -8.4, 2.6, 2.6, .2, "ffd24a"); P(5, 12, -8.3, 2, 2, .2, "e0557a")
 start("kitchen", setsF, at(2)); room("f0cf8a", "e9e4da", M.Marble, "fff6e0"); window(0, 9.2, "9fd6ff")
 for i = -4, 4 do for k = -1, 2 do if (i + k) % 2 == 0 then P(i * 3, .03, k * 3, 3, .06, 3, "63b3a6", M.Marble) end end end
@@ -83,7 +83,7 @@ for n, h in {{-15, "d98a4e", 11}, {0, "5fa8b0", 14}, {15, "c96a78", 12}} do
 	P(x, 2.4, -10.9, 2.6, 4.8, .3, "6b3f28", M.Wood)
 	for _, dx in {-3.8, 3.8} do P(x + dx, 8, -10.9, 2.6, 2.8, .3, "ffffff"); P(x + dx, 8, -10.75, 2.1, 2.3, .2, "ffe9a0", M.Neon) end
 end
-for _, x in {-7.5, 7.5} do P(x, 4.5, -5.6, .4, 9, .4, "2e2f36", M.Metal); lamp(x, 9.4, -5.6, "ffd98a", 34, 1.6); tree(x * 2.6, -7, .9, "4f9a4a") end
+for _, x in {-7.5, 7.5} do P(x, 4.5, -5.6, .4, 9, .4, "2e2f36", M.Metal); lamp(x, 9.4, -5.6, "ffd98a", 30, .5); tree(x * 2.6, -7, .9, "4f9a4a") end
 start("forest", setsF, at(6)); outside("4a7d3f", M.Grass); P(0, .05, 0, 9, .1, 90, "8a6a48", M.Ground)
 math.randomseed(7)
 for i = 1, 46 do
@@ -91,14 +91,14 @@ for i = 1, 46 do
 	tree(side * math.random(8, 34), math.random(-40, 0), .9 + math.random() * .8, ({"2f6b45", "3a7d4d", "285c40"})[i % 3 + 1])
 end
 for i = 1, 26 do local x = math.random(5, 9) * (i % 2 == 0 and 1 or -1); P(x, .5, math.random(-12, 6), .5, .5, .5, ({"ff9ac0", "ffe27a", "c9a6ff"})[i % 3 + 1], nil, "Ball") end
-for _, x in {-5.5, 5.5} do lamp(x, 3.4, -5, "ffe3a0", 26, 1.5); P(x, 1.5, -5, .35, 3, .35, "3a3a44", M.Metal) end
+for _, x in {-5.5, 5.5} do lamp(x, 3.4, -5, "ffe3a0", 18, .3); P(x, 1.5, -5, .35, 3, .35, "3a3a44", M.Metal) end
 
 local far = Vector3.new(0, -500, 0)
 start("suitcase", propsF, far); P(0, 1.3, 0, 3, 2.3, 1, "a8323a", M.Leather); P(0, 2.65, 0, 1.1, .4, .3, "3a2020"); for _, x in {-.9, .9} do P(x, 1.3, .03, .3, 2.36, 1.02, "e0b060") end
 start("table", propsF, far); table_(0, 0, 3, "8b5a2b")
 start("cake", propsF, far); table_(0, 0, 2.2, "a8683a"); P(0, 3.1, 0, 1, 1.5, 1.5, "f7b6cc", nil, "Cylinder", UP); P(0, 3.75, 0, .3, 1.55, 1.55, "ffffff", nil, "Cylinder", UP); P(0, 4.2, 0, .14, .7, .14, "7fc8ff"); P(0, 4.65, 0, .25, .25, .25, "ffd24a", M.Neon, "Ball")
 start("gate", propsF, far)
-for _, x in {-4.6, 4.6} do P(x, 4, 0, 1.6, 8, 1.6, "77727f", M.Cobblestone); P(x, 8.3, 0, 2, .6, 2, "5e5a66", M.Slate); lamp(x, 9.3, 0, "ffe9a8", 24, 1.4) end
+for _, x in {-4.6, 4.6} do P(x, 4, 0, 1.6, 8, 1.6, "77727f", M.Cobblestone); P(x, 8.3, 0, 2, .6, 2, "5e5a66", M.Slate); lamp(x, 9.3, 0, "ffe9a8", 20, .3) end
 for i = -7, 7 do P(i * .54, 3.4, 0, .2, 6.6, .2, "2b2d35", M.Metal); P(i * .54, 6.9, 0, .35, .5, .35, "d9b04a", M.Metal) end
 for _, y in {1.2, 5.6} do P(0, y, 0, 8, .3, .3, "2b2d35", M.Metal) end
 
@@ -139,7 +139,8 @@ end
 for id, c in data.cast do rig(id, c) end
 
 local sky = Lighting:FindFirstChildOfClass("Atmosphere") or Instance.new("Atmosphere"); sky.Density = .25; sky.Parent = Lighting
-Lighting.GlobalShadows = true; Lighting.EnvironmentDiffuseScale = .6; Lighting.EnvironmentSpecularScale = .3
+local bloom = Lighting:FindFirstChildOfClass("BloomEffect") or Instance.new("BloomEffect"); bloom.Intensity = .35; bloom.Threshold = 2; bloom.Size = 16; bloom.Parent = Lighting
+Lighting.GlobalShadows = true; Lighting.ExposureCompensation = -.15; Lighting.EnvironmentDiffuseScale = .6; Lighting.EnvironmentSpecularScale = .3
 local sps = game:GetService("StarterPlayer").StarterPlayerScripts
 local prev = sps:FindFirstChild("SBTPlayer"); if prev then prev:Destroy() end
 local ls = Instance.new("LocalScript"); ls.Name = "SBTPlayer"; ls.Source = PLAYER; ls.Parent = sps
