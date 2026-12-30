@@ -51,5 +51,5 @@ def main():
         f = TTFont(font); f.flavor = None; f.save(tmp / "lilita.ttf")
         B.run(["ffmpeg", "-y", "-v", "error", "-ss", start, "-i", rec, "-i", tmp / "a.wav", "-t", d, "-map", "0:v", "-map", "1:a",
                "-vf", f"crop={w}:{h}:{(x0 + x1 - w) // 2}:{y0 + 3},scale=1080:1920:flags=lanczos,unsharp=5:5:0.4,ass={tmp / 'c.ass'}:fontsdir={tmp},fps=30",
-               "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], "join")
+               "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-af", "alimiter=limit=0.75:level=false", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], "join")
 main()
