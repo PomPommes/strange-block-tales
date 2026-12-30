@@ -1,7 +1,9 @@
 -- LocalScript: plays the story against a clock. Green flash = start, red flash = end (used to cut the recording).
 local Http, RS, Run, Lighting = game:GetService("HttpService"), game:GetService("ReplicatedStorage"), game:GetService("RunService"), game:GetService("Lighting")
 local data = Http:JSONDecode(RS.SBT.Data.Value)
-local sets, rigs = workspace:WaitForChild("Sets"), RS.SBT.Rigs
+local sets, rigs = RS.SBT.Sets, RS.SBT.Rigs
+local shown   -- the set on stage; the others wait in storage, because streaming drops far-away parts
+RS.SBT.Props.Parent = workspace
 local cam = workspace.CurrentCamera
 pcall(function() game.StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.All, false) end)
 pcall(function() game.StarterGui:SetCore("TopbarEnabled", false) end)
@@ -95,7 +97,9 @@ local function clear() for _, a in live do a.model:Destroy() end; live = {} end
 local function begin(i)
 	clear()
 	local shot = data.shots[i]
-	local set = sets[shot.set]; local origin = set.PrimaryPart.CFrame
+	local set = shown and shown.Name == shot.set and shown or sets[shot.set]
+	if set ~= shown then if shown then shown.Parent = sets end; set.Parent = workspace; shown = set end
+	local origin = set.PrimaryPart.CFrame
 	local tm = TIME[shot.time]
 	Lighting.ClockTime, Lighting.Brightness, Lighting.Ambient, Lighting.OutdoorAmbient = tm[1], tm[2], tm[3], tm[3]
 	local fog = Lighting:FindFirstChildOfClass("Atmosphere"); if fog then fog.Density = shot.effect == "fog" and .5 or .25 end

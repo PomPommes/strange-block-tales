@@ -11,8 +11,8 @@ local sv = Instance.new("StringValue"); sv.Name = "Data"; sv.Value = DATA; sv.Pa
 Players.CharacterAutoLoads = false
 
 local C, M = Color3.fromHex, Enum.Material
-local setsF = Instance.new("Folder"); setsF.Name = "Sets"; setsF.Parent = workspace
-local propsF = Instance.new("Folder"); propsF.Name = "Props"; propsF.Parent = workspace
+local setsF = Instance.new("Folder"); setsF.Name = "Sets"; setsF.Parent = store
+local propsF = Instance.new("Folder"); propsF.Name = "Props"; propsF.Parent = store
 local model, base
 local function start(name, parent, at)
 	model = Instance.new("Model"); model.Name = name; base = at
@@ -143,6 +143,5 @@ Lighting.GlobalShadows = true; Lighting.EnvironmentDiffuseScale = .6; Lighting.E
 local sps = game:GetService("StarterPlayer").StarterPlayerScripts
 local prev = sps:FindFirstChild("SBTPlayer"); if prev then prev:Destroy() end
 local ls = Instance.new("LocalScript"); ls.Name = "SBTPlayer"; ls.Source = PLAYER; ls.Parent = sps
-workspace.CurrentCamera.CFrame = CFrame.lookAt(at(1) + Vector3.new(0, 5, 22), at(1) + Vector3.new(0, 4, 0))
 print("SBT ready: " .. #rigs:GetChildren() .. " characters, " .. #setsF:GetChildren() .. " sets")
 return true
